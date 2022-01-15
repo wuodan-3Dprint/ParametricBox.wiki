@@ -1,8 +1,8 @@
-<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/FullBox.png" width="256">
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/FullBox.png" width="512">
 
 This is a simple box with a sliding cover. The necessary overhangs are on the inside of the box.
 
-<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/CrossSection.png" width="256">
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/CrossSection.png" width="512">
 
 Having the overhangs on the inside causes the opening to be a bit smaller than the inside pocket!
 
@@ -13,7 +13,7 @@ Having the overhangs on the inside causes the opening to be a bit smaller than t
 1. Open the "Spreadsheet".
 1. Edit the values of the aliases as needed.
 
-<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/SpreadSheet.png" width="256">
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/SpreadSheet.png" width="512">
 
 # Settings
 
@@ -47,11 +47,11 @@ If you are not sure about the best clearance settings for your printer, then do 
 1. Print the 3 new sliders
 1. After you decide on the best slider, reduce `maxSliderGap` by `sliderGapReduction` and set `sliderGapReduction`=0 for any further boxes.
 
-<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/2ndAttemptWithDifferentSliders.jpg" width="128">
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/2ndAttemptWithDifferentSliders.jpg" width="256">
 
 ## Prevent threading
 
-<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/1stAttemptWithThreading.jpg" width="128">
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/1stAttemptWithThreading.jpg" width="256">
 
 Right angles inside the box are prone to threading. `antiThreadingRadius` defines the radius of small rounding (fillet) used to prevent this. Reduce print speed if this is set to 0.
 
