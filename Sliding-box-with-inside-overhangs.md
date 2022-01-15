@@ -1,8 +1,8 @@
-<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/FullBox.png" width="128">
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/FullBox.png" width="256">
 
 This is a simple box with a sliding cover. The necessary overhangs are on the inside of the box.
 
-<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/CrossSection.png" width="128">
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/CrossSection.png" width="256">
 
 Having the overhangs on the inside causes the opening to be a bit smaller than the inside pocket!
 
@@ -12,18 +12,20 @@ Having the overhangs on the inside causes the opening to be a bit smaller than t
 1. Open the "Spreadsheet".
 1. Edit the values of the aliases as needed.
 
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/SpreadSheet.png" width="256">
+
 Alias | Value | Description
 --- | ---: | ---
 boxX | 60 | Width of box
 boxY | 50 | Length of box
 boxZ | 30 | Height of box
 thinWall | 2 | Thickness of walls
-maxSliderGap | 0.5 | The size of the clearance between box and slider
-sliderGapReduction | 0.3 | Reduction of the clearance on the slider only
+maxSliderGap | 0.3 | The size of the clearance between box and slider
+sliderGapReduction | 0.0 | Reduction of the clearance on the slider only
 antiThreadingRadius | 0.5 | Radius of inner corners where threading is expected
 
-All values are in milimetres.
-`boxX`, `boxY` and `boxZ` should be clear. Any wall will be `thinWall` thick.
+All values are in millimeters.
+`boxX`, `boxY` and `boxZ` should be clear. Any wall including the slider will be `thinWall` thick.
 `maxSliderGap` plus `sliderGapReduction` is the size of the clearance on all sides of the slider where it touches the box.
 
 If you are not sure about the best clearance settings for your printer, then do this to find out:
@@ -35,10 +37,8 @@ If you are not sure about the best clearance settings for your printer, then do 
 1. Set `sliderGapReduction`=0.2, select the slider only and export to stl-file.
 1. Repeat last step for `sliderGapReduction`=0.25 and for `sliderGapReduction`=0.3
 1. Print the 3 new sliders
-1. After you decide on the best slider, reduce `maxSliderGap` by `sliderGapReduction` and set `sliderGapReduction`=0
+1. After you decide on the best slider, reduce `maxSliderGap` by `sliderGapReduction` and set `sliderGapReduction`=0 for any further boxes.
 
-`maxSliderGap` to 0.5mm and `antiThreadingRadius` to 0.
-Print everything and find out that the slider is a bit lose.
 
 
 <img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/SpreadSheet.png" width="128">
