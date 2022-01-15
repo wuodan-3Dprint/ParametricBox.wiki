@@ -7,12 +7,15 @@ This is a simple box with a sliding cover. The necessary overhangs are on the in
 Having the overhangs on the inside causes the opening to be a bit smaller than the inside pocket!
 
 # Usage
+
 1. Download the [MinimalSlidingBoxWithInsideOverhangs.FCStd](https://github.com/wuodan-3Dprint/ParametricBox/raw/main/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/MinimalSlidingBoxWithInsideOverhangs.FCStd) file.
 1. Open the file in FreeCAD. (I'm using version 0.19 release date 2021/12/04.)
 1. Open the "Spreadsheet".
 1. Edit the values of the aliases as needed.
 
 <img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/SpreadSheet.png" width="256">
+
+# Settings
 
 Alias | Value | Description
 --- | ---: | ---
@@ -25,10 +28,15 @@ sliderGapReduction | 0.0 | Reduction of the clearance on the slider only
 antiThreadingRadius | 0.5 | Radius of inner corners where threading is expected
 
 All values are in millimeters.
+
 `boxX`, `boxY` and `boxZ` should be clear. Any wall including the slider will be `thinWall` thick.
+
 `maxSliderGap` plus `sliderGapReduction` is the size of the clearance on all sides of the slider where it touches the box.
 
+## Finding out the ideal clearance
+
 If you are not sure about the best clearance settings for your printer, then do this to find out:
+
 1. Define a small box with `boxX`=20, `boxY`=20, `boxZ`=15 and `thinWall`=2
 1. Define a large clearance with `maxSliderGap`=0.5 and `sliderGapReduction`=0
 1. Select everything (Ctrl-A) and export to a .stl file
@@ -39,10 +47,12 @@ If you are not sure about the best clearance settings for your printer, then do 
 1. Print the 3 new sliders
 1. After you decide on the best slider, reduce `maxSliderGap` by `sliderGapReduction` and set `sliderGapReduction`=0 for any further boxes.
 
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/2ndAttemptWithDifferentSliders.jpg" width="128">
+
+## Prevent threading
+
+<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/1stAttemptWithThreading.jpg" width="128">
+
+Right angles inside the box are prone to threading. `antiThreadingRadius` defines the radius of small rounding (fillet) used to prevent this. Reduce print speed if this is set to 0.
 
 
-<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/SpreadSheet.png" width="128">
-
-
-
-<img src="images/ParametricBox/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/1stAttemptWithThreading.jpg" width="48">
