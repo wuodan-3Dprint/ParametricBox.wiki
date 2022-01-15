@@ -55,4 +55,9 @@ If you are not sure about the best clearance settings for your printer, then do 
 
 Right angles inside the box are prone to threading. `antiThreadingRadius` defines the radius of small rounding (fillet) used to prevent this. Reduce print speed if this is set to 0.
 
+# Acknowledgments
+* [FreeCAD Electronic Enclosure Using Simple Parametric Design Techniques](https://youtu.be/cJfbINgyz-k): Tutorial helped me a lot
+* [Spiral dice tower box](https://www.thingiverse.com/thing:4738530): Inspiration to make a box with a slider
+* My son for being super critical when told to be. He also said: "The design is boring" :) so next design has to be a bit more appealing.
+
 
