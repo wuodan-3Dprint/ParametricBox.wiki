@@ -6,6 +6,14 @@ This is a simple box with a sliding cover. The necessary overhangs are on the in
 
 Having the overhangs on the inside causes the opening to be a bit smaller than the inside pocket!
 
+# Table of contents
+
+- [Usage](#usage)
+- [Settings](#settings)
+  * [Finding out the ideal clearance](#finding-out-the-ideal-clearance)
+  * [Prevent threading](#prevent-threading)
+- [Acknowledgments](#acknowledgments)
+
 # Usage
 
 1. Download the [MinimalSlidingBoxWithInsideOverhangs.FCStd](https://github.com/wuodan-3Dprint/ParametricBox/raw/main/BoxWithSlider/MinimalSlidingBoxWithInsideOverhangs/MinimalSlidingBoxWithInsideOverhangs.FCStd) file.
