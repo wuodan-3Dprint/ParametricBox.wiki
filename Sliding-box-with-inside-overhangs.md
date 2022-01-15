@@ -67,5 +67,3 @@ Right angles inside the box are prone to threading. `antiThreadingRadius` define
 * [FreeCAD Electronic Enclosure Using Simple Parametric Design Techniques](https://youtu.be/cJfbINgyz-k): Tutorial helped me a lot
 * [Spiral dice tower box](https://www.thingiverse.com/thing:4738530): Inspiration to make a box with a slider
 * My son for being super critical when told to be. He also said: "The design is boring" :) so next design has to be a bit more appealing.
-
-
