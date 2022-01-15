@@ -10,7 +10,7 @@ Having the overhangs on the inside causes the opening to be a bit smaller than t
 
 - [Usage](#usage)
 - [Settings](#settings)
-  * [Finding out the ideal clearance](#finding-out-the-ideal-clearance)
+  * [Determining the ideal clearance](#determining-the-ideal-clearance)
   * [Prevent threading](#prevent-threading)
 - [Acknowledgments](#acknowledgments)
 
@@ -41,7 +41,7 @@ All values are in millimeters.
 
 `maxSliderGap` plus `sliderGapReduction` is the size of the clearance on all sides of the slider where it touches the box.
 
-## Finding out the ideal clearance
+## Determining the ideal clearance
 
 If you are not sure about the best clearance settings for your printer, then do this to find out:
 
